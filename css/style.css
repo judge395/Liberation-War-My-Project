@@ -1,0 +1,15 @@
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+.cat1 img{
+    border-radius: 10px;
+    
+}

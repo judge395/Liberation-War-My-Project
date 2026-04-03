@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liberation War Archive</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- 🔷 Navbar Start -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Liberation War Archive</a>
+
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="documents.html">Documents</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="interviews.html">Interviews</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="gallery.html">Gallery</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 🔷 Navbar End -->
+
+
+  <!-- 🔶 Hero Section -->
+
+  <div id="heroSlider" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="images/image-216.jpg" class="d-block w-100" height="400" />
+        <div class="carousel-caption">
+          <h3>Gallery</h3>
+          <p>History of 1971</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+  <div class="container my-5">
+
+    <!-- 🔷 Section Title -->
+    <h2 class="text-center text-primary mb-5">Photographs Gallery</h2>
+
+    <!-- 🔶 a, b, c Explanation Cards -->
+
+    <div class="row g-4 mb-5">
+
+      <!-- a -->
+      <div class="col-md-4">
+        <div class="card shadow h-100 p-3 text-center">
+          <h5 class="text-danger">Curated Collection</h5>
+          <p>
+            Liberation War এর গুরুত্বপূর্ণ মুহূর্ত, স্থান এবং মানুষের ছবি
+            এখানে সুন্দরভাবে সংগ্রহ ও প্রদর্শন করা হয়েছে।
+          </p>
+        </div>
+      </div>
+
+      <!-- b -->
+      <div class="col-md-4">
+        <div class="card shadow h-100 p-3 text-center">
+          <h5 class="text-success">Categorized Gallery</h5>
+          <p>
+            ছবি গুলো events, locations এবং themes অনুযায়ী ভাগ করা হয়েছে
+            যাতে সহজে খুঁজে পাওয়া যায়।
+          </p>
+        </div>
+      </div>
+
+      <!-- c -->
+      <div class="col-md-4">
+        <div class="card shadow h-100 p-3 text-center">
+          <h5 class="text-dark">Zoom & Download</h5>
+          <p>
+            High-resolution image zoom করে দেখা যায় এবং download করার
+            সুবিধাও রয়েছে।
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+  <div class="container my-5">
+ 
+    <h2 class="text-center mb-4"> Gallery </h2>
+
+    <!-- 🔷*****************  Filter Buttons -->
+
+    <div class="text-center mb-4">
+      <button class="btn btn-primary m-1" onclick="filterSelection('all')">All</button>
+      <button class="btn btn-success m-1" onclick="filterSelection('event')">Events</button>
+      <button class="btn btn-warning m-1" onclick="filterSelection('place')">Locations</button>
+      <button class="btn btn-danger m-1" onclick="filterSelection('people')">People</button>
+    </div>
+
+    <!-- 🔷 Gallery -->
+    <div class="row g-3">
+
+      <!-- Event -->
+      <div class="col-md-4 filter event">
+        <div class="card shadow">
+          <img src="images/boat.png" class="card-img-top">
+          <div class="p-2 text-center">
+            <button class="btn btn-sm btn-primary" onclick="showImage(this)">View</button>
+            <a href="images/boat.png" download class="btn btn-sm btn-success">Download</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Event -->
+      <div class="col-md-4 filter event">
+        <div class="card shadow">
+          <img src="images/ja1.jpg" class="card-img-top">
+          <div class="p-2 text-center">
+            <button class="btn btn-sm btn-primary" onclick="showImage(this)">View</button>
+            <a href="images/ja1.jpg" download class="btn btn-sm btn-success">Download</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Place -->
+      <div class="col-md-4 filter place">
+        <div class="card shadow">
+          <img src="https://picsum.photos/400/300?3" class="card-img-top">
+          <div class="p-2 text-center">
+            <button class="btn btn-sm btn-primary" onclick="showImage(this)">View</button>
+            <a href="https://picsum.photos/400/300?3" download class="btn btn-sm btn-success">Download</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Place -->
+      <div class="col-md-4 filter place">
+        <div class="card shadow">
+          <img src="https://picsum.photos/400/300?4" class="card-img-top">
+          <div class="p-2 text-center">
+            <button class="btn btn-sm btn-primary" onclick="showImage(this)">View</button>
+            <a href="https://picsum.photos/400/300?4" download class="btn btn-sm btn-success">Download</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- People -->
+      <div class="col-md-4 filter people">
+        <div class="card shadow">
+          <img src="https://picsum.photos/400/300?5" class="card-img-top">
+          <div class="p-2 text-center">
+            <button class="btn btn-sm btn-primary" onclick="showImage(this)">View</button>
+            <a href="https://picsum.photos/400/300?5" download class="btn btn-sm btn-success">Download</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- People -->
+      <div class="col-md-4 filter people">
+        <div class="card shadow">
+          <img src="https://picsum.photos/400/300?6" class="card-img-top">
+          <div class="p-2 text-center">
+            <button class="btn btn-sm btn-primary" onclick="showImage(this)">View</button>
+            <a href="https://picsum.photos/400/300?6" download class="btn btn-sm btn-success">Download</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- 🔷*********************************  Modal -->
+
+  <div class="modal fade" id="imageModal">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-body text-center">
+          <img id="modalImg" class="img-fluid">
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <script>
+    // 🔍 ******************************** Image Zoom
+
+    function showImage(btn) {
+      let img = btn.closest(".card").querySelector("img").src;
+      document.getElementById("modalImg").src = img;
+
+      new bootstrap.Modal(document.getElementById("imageModal")).show();
+    }
+
+    // 🔎 ************************* Filter Function (100% Working)
+
+    function filterSelection(category) {
+      let items = document.querySelectorAll(".filter");
+
+      items.forEach(item => {
+        if (category === "all") {
+          item.style.display = "block";
+        } else {
+          if (item.classList.contains(category)) {
+            item.style.display = "block";
+          } else {
+            item.style.display = "none";
+          }
+        }
+      });
+    }
+
+    // 🔥********************* Page load হলে সব দেখাবে
+
+    filterSelection("all");
+  </script>
+
+
+  <!-- 🔶*********************** Footer -->
+
+  <footer class="bg-dark text-white text-center p-3 mt-5">
+    <p class="mb-0">© 2026 Liberation War Archive | All Rights
+      Reserved</p>
+
+  </footer>
+
+  <!-- Bootstrap JS -->
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+  </script>
+
+</body>
+
+</html>
